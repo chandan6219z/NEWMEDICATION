@@ -1,0 +1,6 @@
+{
+  "name": "CareNest",
+  "description": "Warm, intuitive medication management system for senior living homes with caretaker schedules, automatic stock tracking, and a senior-friendly resident portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
